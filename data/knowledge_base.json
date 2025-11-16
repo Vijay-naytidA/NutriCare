@@ -1,0 +1,47 @@
+[
+  {
+    "id": "doc_low_carb_1",
+    "diet": "Low_Carb",
+    "text": "A low-carb diet focuses on restricting carbohydrates found in grains, starchy vegetables, and sugary foods. It is often used for weight loss and managing blood sugar levels. A typical low-carb diet includes non-starchy vegetables like broccoli and spinach, lean meats, fish, and eggs. It's important to consume healthy fats from sources like avocados and olive oil."
+  },
+  {
+    "id": "doc_low_carb_2",
+    "diet": "Low_Carb",
+    "text": "For a successful low-carb diet, you should avoid sugary drinks, white bread, pasta, and rice. Instead, opt for whole grains in moderation and load up on leafy greens. This diet can also help with diabetes management by controlling glucose spikes. Patients with diabetes should monitor their blood sugar closely."
+  },
+  {
+    "id": "doc_balanced_1",
+    "diet": "Balanced",
+    "text": "A balanced diet provides all the necessary nutrients in the right proportions to maintain health. It includes a variety of food groups: fruits, vegetables, whole grains, lean proteins, and healthy fats. It's suitable for overall health maintenance and can be adapted for different goals like weight management or muscle gain."
+  },
+  {
+    "id": "doc_balanced_2",
+    "diet": "Balanced",
+    "text": "The key to a balanced diet is variety and portion control. Ensure your plate is filled with colorful vegetables, a source of lean protein like chicken or legumes, and a small portion of whole grains like quinoa or brown rice. This approach supports a healthy metabolism and long-term well-being."
+  },
+  {
+    "id": "doc_low_sodium_1",
+    "diet": "Low_Sodium",
+    "text": "A low-sodium diet is designed to reduce salt intake, which is essential for managing hypertension (high blood pressure) and heart disease. It involves avoiding processed foods, canned soups, and fast food, which are typically high in sodium. Cooking at home with fresh ingredients and herbs is highly recommended."
+  },
+  {
+    "id": "doc_low_sodium_2",
+    "diet": "Low_Sodium",
+    "text": "When following a low-sodium diet, look for 'no-salt-added' labels on products and use spices like garlic, ginger, and black pepper to flavor your food instead of salt. Regular monitoring of blood pressure is a key part of this lifestyle."
+  },
+  {
+    "id": "doc_hypertension_1",
+    "disease": "Hypertension",
+    "text": "Hypertension, or high blood pressure, is a common condition that can lead to serious health problems like heart disease and stroke. Lifestyle changes, including a low-sodium diet and regular exercise, are critical for managing it. It's recommended to consult a doctor before starting a new diet plan."
+  },
+  {
+    "id": "doc_diabetes_1",
+    "disease": "Diabetes",
+    "text": "Diabetes is a chronic disease that affects how your body uses glucose. Proper management involves diet, exercise, and medication. A diet with a focus on controlling carbohydrate intake and avoiding simple sugars is often recommended to maintain stable blood glucose levels. This includes choosing complex carbs and high-fiber foods."
+  },
+  {
+    "id": "doc_obesity_1",
+    "disease": "Obesity",
+    "text": "Obesity is a medical condition defined by excess body fat. It is a major risk factor for other diseases like diabetes and hypertension. Effective management involves a combination of a balanced, calorie-controlled diet and increased physical activity. Focus on whole foods and nutrient-dense options."
+  }
+]

@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+psycopg2-binary
+chromadb
+langchain
+langchain-community
+langchain-mistralai
+langchain-huggingface
+huggingface_hub
+python-dotenv
+tiktoken
