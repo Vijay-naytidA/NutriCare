@@ -71,7 +71,5 @@ The **Mistral 7B** model generates a final response.
 | Backend | Python |
 | Inference | HuggingFace / GGUF runtime |
 
----
 
-## 📂 Project Structure (Suggested)
 
